@@ -1,0 +1,369 @@
+// Research / projects layout (boxed areas with a floated figure),
+// matching https://www.riccardodesanti.com/research/
+
+.research-header {
+  display: flex;
+  gap: 1.5rem;
+  align-items: stretch;
+}
+.research-header .research-text {
+  flex: 1;
+  min-width: 0;
+}
+.research-header .research-text h3 {
+  margin-top: 0;
+  margin-bottom: 0.75rem;
+}
+.research-header .research-text p {
+  margin-bottom: 0.75rem;
+  text-align: justify;
+  hyphens: auto;
+}
+.research-header .research-text ul {
+  margin-bottom: 0;
+  padding-left: 1.25rem;
+}
+.research-header .research-text ul li {
+  margin-bottom: 0.25rem;
+}
+.research-header .research-figure {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 45%;
+}
+.research-header .research-figure img,
+.research-header .research-figure video {
+  width: auto;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border-radius: 6px;
+  display: block;
+}
+.research-header .research-figure.research-figure--small {
+  align-self: flex-start;
+  align-items: flex-start;
+  justify-content: flex-start;
+  flex: 0 0 var(--rf-w, 47%);
+  max-width: var(--rf-w, 47%);
+  margin-top: 0.35rem;
+}
+.research-header .research-figure.research-figure--small img,
+.research-header .research-figure.research-figure--small video {
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+.research-header:has(.research-figure--small) {
+  display: block;
+  gap: 0;
+}
+.research-header:has(.research-figure--small) .research-figure--small {
+  float: right;
+  margin-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  align-self: auto;
+}
+.research-header:has(.research-figure--small) .research-text ul {
+  clear: both;
+}
+// opt-out: keep a question list directly under its paragraph instead of
+// pushing it below the floated figure
+.research-header:has(.research-figure--small) .research-text ul.no-clear {
+  clear: none;
+}
+.research-header:has(.research-figure--small)::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+@media (max-width: 768px) {
+  .research-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .research-header .research-figure {
+    flex: none;
+    max-width: 100%;
+    align-self: stretch;
+  }
+  .research-header .research-figure img,
+  .research-header .research-figure video {
+    width: 100%;
+    height: auto;
+    max-height: none;
+  }
+  .research-header:has(.research-figure--small) .research-figure--small {
+    float: none !important;
+    margin: 0 auto 0.75rem !important;
+    flex: 0 0 70% !important;
+    max-width: 70% !important;
+    align-self: center !important;
+  }
+}
+
+.research-intro {
+  margin-bottom: 2rem;
+}
+.research-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.research-area {
+  background-color: #f6f8fa;
+  border: 1px solid #e1e4e8;
+  border-radius: 10px;
+  padding: 1.5rem 2rem;
+  margin-bottom: 1.75rem;
+  // keep anchored sections (e.g. /research/#interest-1) clear of the fixed navbar
+  scroll-margin-top: 4.5rem;
+}
+.research-area > h3 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+.research-area .research-affiliation {
+  margin-top: -0.75rem;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+}
+.research-area h4 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+.research-area .publications {
+  margin-bottom: 0.5rem;
+  margin-top: 0;
+}
+.research-area .publications ol.bibliography {
+  background-color: rgba(0, 0, 0, 0);
+}
+.research-area .publications ol.bibliography li > .row {
+  margin-left: 0;
+  margin-right: 0;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 1rem;
+}
+.research-area .publications ol.bibliography li > .row > .col-sm-2 {
+  flex: 0 0 7.5rem;
+  max-width: 7.5rem;
+  padding-left: 0;
+  padding-right: 0;
+}
+.research-area .publications ol.bibliography li > .row > .col-sm-8 {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: none;
+  padding-left: 0;
+  padding-right: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+@media (max-width: 576px) {
+  .research-area .publications ol.bibliography li > .row {
+    flex-wrap: wrap;
+  }
+  .research-area .publications ol.bibliography li > .row > .col-sm-2 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .research-area {
+    padding: 1.25rem 1.25rem;
+  }
+}
+.projects-group,
+.research-group {
+  margin-top: 2.5rem;
+  margin-bottom: 1.25rem;
+}
+.research-area--highlight {
+  box-shadow: 0 0 0 4px #fff5ad;
+}
+html[data-theme="dark"] .research-area {
+  background-color: var(--global-card-bg-color);
+  border-color: var(--global-divider-color);
+}
+
+// Personal page: 4:3 photo(s) with label, title, date and a short description
+
+.inspiration-item {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  margin-bottom: 2.5rem;
+}
+.inspiration-thumbs {
+  flex: 0 0 300px;
+  display: flex;
+  gap: 0.5rem;
+}
+.inspiration-thumb {
+  flex: 1 1 0;
+  min-width: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: 6px;
+  background-color: var(--global-divider-color);
+}
+.inspiration-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+// Two photos side by side: hovering one makes it grow and the other shrink,
+// in both directions. The row reserves the height of the grown photo, so the
+// photos scale around the middle without pushing the rest of the page around.
+.inspiration-thumbs--pair {
+  aspect-ratio: 1.94;
+  align-items: center;
+}
+.inspiration-thumbs--pair .inspiration-thumb {
+  height: auto;
+  align-self: center;
+}
+@media (hover: hover) {
+  .inspiration-thumbs--pair .inspiration-thumb {
+    transition: flex-grow 0.35s ease;
+  }
+  .inspiration-thumbs--pair:hover .inspiration-thumb {
+    flex-grow: 0.7;
+  }
+  .inspiration-thumbs--pair .inspiration-thumb:hover {
+    flex-grow: 1.7;
+  }
+}
+.inspiration-text {
+  flex: 1;
+  min-width: 0;
+}
+.inspiration-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--global-theme-color);
+  margin-bottom: 0.25rem;
+}
+.inspiration-text h3 {
+  margin-top: 0;
+  margin-bottom: 0.2rem;
+  font-size: 1.25rem;
+}
+.inspiration-date {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.5rem;
+}
+.inspiration-text p {
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0;
+}
+@media (max-width: 768px) {
+  .inspiration-item {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .inspiration-thumbs {
+    flex: none;
+    width: 100%;
+  }
+}
+
+// About: research interests use the publication list layout with a wider thumbnail
+
+@media (min-width: 576px) {
+  .about-interests ol.bibliography li .row > .abbr {
+    flex: 0 0 30%;
+    max-width: 30%;
+  }
+  .about-interests ol.bibliography li .row > .col-sm-8 {
+    flex: 0 0 70%;
+    max-width: 70%;
+  }
+}
+
+// About: "ongoing" / "previous" group labels in the research section
+
+.about-research-group {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--global-text-color-light);
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+// About: education entries
+
+.about-edu {
+  border-left: 3px solid var(--global-divider-color);
+  padding-left: 1rem;
+  margin-bottom: 1.25rem;
+}
+.about-edu-school {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.about-edu-full {
+  font-size: 0.85rem;
+  color: var(--global-text-color-light);
+  margin-bottom: 0.25rem;
+}
+.about-edu-degree {
+  font-style: italic;
+}
+
+// "PDF" button that reveals a note instead of opening a file
+
+.request-only {
+  display: inline-block;
+}
+.request-only > .request-toggle {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+// same look as the theme's `a.btn` publication buttons
+.request-only > label.btn {
+  cursor: pointer;
+  margin: 0;
+  color: var(--global-text-color);
+  border: 1px solid var(--global-text-color);
+  padding: 0.25rem 1rem;
+}
+.request-only > label.btn:hover,
+.request-only > .request-toggle:focus-visible + label.btn {
+  color: var(--global-theme-color);
+  border-color: var(--global-theme-color);
+}
+.request-only > .request-note {
+  display: none;
+  margin-left: 0.6rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: var(--global-text-color-light);
+}
+.request-only > .request-toggle:checked ~ .request-note {
+  display: inline;
+}
+
+// CV: embedded PDF
+
+.cv-pdf {
+  width: 100%;
+  height: 80vh;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 6px;
+}

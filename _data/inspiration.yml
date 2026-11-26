@@ -1,0 +1,42 @@
+# Entries for the personal page (/personal/), shown top to bottom.
+#
+# Each entry has photos on the left and label + title + date + description on the right.
+#
+# Fields:
+#   label:       small category line above the title (optional)
+#   title:       the heading
+#   date:        small line under the title (optional)
+#   description: a sentence or two
+#   images:      one or two photos, e.g. [/assets/img/personal/x.jpg]
+#   image:       a single photo (same as images with one entry)
+#   youtube:     VIDEO_ID instead of a photo; thumbnail and link come from YouTube
+#                (VIDEO_ID is the part after "watch?v=")
+#   link:        optional; makes the photos and title clickable
+
+- label: Community
+  title: Volunteering @ Ewha Srang School, Cambodia
+  date: Jan 2023
+  description: >
+    I mentored students at Ewha Srang School in Cambodia. Teaching
+    them, and learning from them in return, showed me how much happiness comes from sharing, and contributing to a community.
+  images:
+    - /assets/img/personal/cambodia-1.jpg
+    - /assets/img/personal/cambodia-2.jpg
+
+- label: Accomplishment &amp; Persistence
+  title: 10K Marathon @ Goyang Olympic Stadium, Korea
+  date: Nov 2025
+  description: >
+    My first 10K race. Training for it, and finally crossing the finish line,
+    taught me what sense of accomplishment feels like &mdash; and how it is built up through persistence.
+  images:
+    - /assets/img/personal/marathon-1.jpg
+
+- label: Immersion
+  title: MadCamp @ KAIST
+  date: Dec 2023 &ndash; Jan 2024
+  description: >
+    For a month, my peers and I built one software project every week. The experience of total immersion, is what now I look for in research.
+  images:
+    - /assets/img/personal/madcamp-1.jpg
+    - /assets/img/personal/madcamp-2.jpg
