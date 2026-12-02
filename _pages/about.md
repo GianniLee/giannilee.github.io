@@ -90,7 +90,7 @@ Here, I highlight my research journey. I started off as generative model for str
         <div class="col-sm-8">
           <div class="title">Assay data-based target selectivity prediction of small molecules via subgraph mining</div>
           <div class="periodical"><em>How can we leverage assay data to predict the target selectivity of de-novo small molecules?</em></div>
-          <div>Placeholder description of this research interest. See <a href="{{ '/research/#interest-3' | relative_url }}">here</a> for more.</div>
+          <div>See <a href="{{ '/research/#interest-3' | relative_url }}">here</a> for more.</div>
           <div class="links">
             <span class="request-only">
               <input type="checkbox" id="req-selectivity-about" class="request-toggle">
