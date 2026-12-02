@@ -27,7 +27,7 @@ latest_posts:
 
 I am a prospective PhD student, currently working as a research intern at [AIGENDRUG](https://aigendrug.com) (Jan 2026&ndash;), advised by Professor [Sun Kim](https://scholar.google.com/citations?user=lI_oWS8AAAAJ&hl=en) at Seoul National University. I am interested in spatiotemporal tissue modeling through cells, genes, and their interactions, to enable personalized therapeutic discovery.
 
-After several months of research, I&rsquo;ve written my first paper, **PIFT: Peptide-Guided Small Molecule Generation via Joint Guidance for Discrete Diffusion and Flow Matching** (_under review_ at ICLR 2027). 
+After several months of research, I&rsquo;ve written my first paper, [**PIFT: Peptide-Guided Small Molecule Generation via Joint Guidance for Discrete Diffusion and Flow Matching**](https://arxiv.org/abs/2610.41322) (_under review_ at ICLR 2027). 
 <!-- This work started from a project on generating small molecules for CP2c, given its known peptide CPTin. -->
 
 My experience in cancer drug and biomarker discovery has led me to a central question: **_how can we predict responses to drug and genetic perturbations while accounting for cellular heterogeneity?_** With this motivation, I am currently working on single-cell perturbation modeling with graph diffusion.
@@ -73,7 +73,7 @@ Here, I highlight my research journey. I started off as generative model for str
           <figure><a href="{{ '/research/#interest-2' | relative_url }}"><img src="{{ '/assets/img/pift.png' | relative_url }}" class="preview z-depth-1 rounded" width="100%" height="auto" alt="Research Interest 2"></a></figure>
         </div>
         <div class="col-sm-8">
-          <div class="title">PIFT: Peptide-guided PPI inhibitor small molecule generation via joint guidance of discrete diffusion and flow matching</div>
+          <div class="title">Peptide-guided PPI inhibitor small molecule generation via joint guidance of discrete diffusion and flow matching</div>
           <div class="periodical"><em>How can we guide model to generate small molecules to using known peptide-target interaction pattern as a reference? How can we tackle the two binders' structural heterogeneity?</em></div>
           <div>See <a href="{{ '/research/#interest-2' | relative_url }}">here</a> for more.</div>
           <div class="links">
