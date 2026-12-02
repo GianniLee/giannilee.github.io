@@ -25,7 +25,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a prospective PhD student, currently working as a research intern at [AIGENDRUG](https://aigendrug.com) (Jan 2026&ndash;), advised by Professor [Sun Kim](https://scholar.google.com/citations?user=lI_oWS8AAAAJ&hl=en) at Seoul National University. My long-term research goal is to build interpretable models that understand the underlying mechanism of heterogeneous responses of tumors, by leveraging diverse data modalities.
+I am a prospective PhD student, currently working as a research intern at [AIGENDRUG](https://aigendrug.com) (Jan 2026&ndash;), advised by Professor [Sun Kim](https://scholar.google.com/citations?user=lI_oWS8AAAAJ&hl=en) at Seoul National University. I am interested in spatiotemporal tissue modeling through cells, genes, and their interactions, to enable personalized therapeutic discovery.
 
 After several months of research, I&rsquo;ve written my first paper, **PIFT: Peptide-Guided Small Molecule Generation via Joint Guidance for Discrete Diffusion and Flow Matching** (_under review_ at ICLR 2027). 
 <!-- This work started from a project on generating small molecules for CP2c, given its known peptide CPTin. -->
