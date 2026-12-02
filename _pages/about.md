@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Research Intern, <a href='https://aigendrug.com' target='_blank'>AIGENDRUG</a><br>B.S. in Computer Science, KAIST (&rsquo;26)
+subtitle: Research Intern, AIGENDRUG<br>B.S. in Computer Science, KAIST (&rsquo;26)
 
 profile:
   align: right
@@ -12,7 +12,7 @@ profile:
     <p>Seoul, South Korea</p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: false # the contact line at the bottom of this page replaces the social icons
 
 announcements:
   enabled: false # includes a list of news items
@@ -111,3 +111,38 @@ Here, I highlight my research journey. I started off as generative model for str
   <div class="about-edu-full">Korea Advanced Institute of Science and Technology</div>
   <div class="about-edu-degree">B.S. in Computer Science (&rsquo;26)</div>
 </div>
+
+<div class="about-contact">
+  Contact: <button type="button" class="copy-email" data-email="jalee0201@gmail.com"><span class="copy-email-label">jalee0201@gmail.com</span><span class="copy-email-hint" aria-hidden="true">copy to clipboard</span></button>, <button type="button" class="copy-email" data-email="jianlee@aigendrug.com"><span class="copy-email-label">jianlee@aigendrug.com</span><span class="copy-email-hint" aria-hidden="true">copy to clipboard</span></button>
+</div>
+
+<script>
+  document.querySelectorAll(".copy-email").forEach(function (button) {
+    function copyFallback(text) {
+      var field = document.createElement("textarea");
+      field.value = text;
+      field.setAttribute("readonly", "");
+      field.style.position = "fixed";
+      field.style.opacity = "0";
+      document.body.appendChild(field);
+      field.select();
+      try {
+        document.execCommand("copy");
+      } catch (error) {
+        window.location.href = "mailto:" + text;
+      }
+      document.body.removeChild(field);
+    }
+
+    button.addEventListener("click", function () {
+      var text = button.dataset.email;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(function () {
+          copyFallback(text);
+        });
+      } else {
+        copyFallback(text);
+      }
+    });
+  });
+</script>
